@@ -1,0 +1,34 @@
+2026-05-21 00:46:54 - INFO - Sistema inicializado
+2026-05-21 00:46:54 - INFO - Cliente creado: Ana Gomez (ID: 1)
+2026-05-21 00:46:54 - ERROR - Error registrando cliente: Email inválido: correo_sin_arroba
+2026-05-21 00:46:54 - INFO - Servicio creado: Reserva de Sala (ID: 1)
+2026-05-21 00:46:54 - INFO - Servicio creado: Alquiler de Proyector 4K (ID: 2)
+2026-05-21 00:46:54 - INFO - Servicio creado: Asesoría de Python Avanzado (ID: 3)
+2026-05-21 00:47:15 - INFO - Sistema inicializado
+2026-05-21 00:47:15 - INFO - Cliente creado: Ana Gomez (ID: 1)
+2026-05-21 00:47:15 - ERROR - Error registrando cliente: Email inválido: correo_sin_arroba
+2026-05-21 00:47:15 - INFO - Servicio creado: Reserva de Sala (ID: 1)
+2026-05-21 00:47:15 - INFO - Servicio creado: Alquiler de Proyector 4K (ID: 2)
+2026-05-21 00:47:15 - INFO - Servicio creado: Asesoría de Python Avanzado (ID: 3)
+2026-05-21 00:48:56 - INFO - Sistema inicializado
+2026-05-21 00:48:56 - INFO - Cliente creado: Ana Gomez (ID: 1)
+2026-05-21 00:48:56 - ERROR - Error registrando cliente: Email inválido: correo_sin_arroba
+2026-05-21 00:48:56 - INFO - Servicio creado: Reserva de Sala (ID: 1)
+2026-05-21 00:48:56 - INFO - Servicio creado: Alquiler de Proyector 4K (ID: 2)
+2026-05-21 00:48:56 - INFO - Servicio creado: Asesoría de Python Avanzado (ID: 3)
+2026-05-21 00:48:56 - INFO - Reserva creada: ID 1 para cliente Ana Gomez
+2026-05-21 00:48:56 - INFO - Reserva 1 confirmada
+2026-05-21 00:48:56 - ERROR - Error procesando pago: Monto insuficiente: necesita $300.00
+2026-05-21 00:48:56 - ERROR - Error creando reserva: La duración debe ser mayor a 0
+2026-05-21 00:48:56 - INFO - Reserva creada: ID 3 para cliente Ana Gomez
+2026-05-21 00:48:56 - INFO - Reserva 3 confirmada
+2026-05-21 00:48:56 - ERROR - Error procesando pago: Monto insuficiente: necesita $100.00
+2026-05-21 00:48:56 - INFO - Reserva creada: ID 4 para cliente Ana Gomez
+2026-05-21 00:48:56 - INFO - Reserva 4 confirmada
+2026-05-21 00:48:56 - INFO - Reserva 4 cancelada
+2026-05-21 00:48:56 - ERROR - Error cancelando reserva: La reserva ya está cancelada
+2026-05-21 00:48:56 - WARNING - Servicio no disponible: El servicio de Sala VIP no está disponible temporalmente
+2026-05-21 00:48:56 - INFO - Cliente creado: Carlos Ruiz (ID: 3)
+2026-05-21 00:48:56 - INFO - Reserva creada: ID 5 para cliente Carlos Ruiz
+2026-05-21 00:48:56 - INFO - Reserva 5 confirmada
+2026-05-21 00:48:56 - ERROR - Error procesando pago: Monto insuficiente: necesita $400.00
